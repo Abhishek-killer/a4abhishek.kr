@@ -1,0 +1,2947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhishek Kumar | Portfolio & Profile</title>
+  <meta name="description" content="Portfolio & Profile of Abhishek Kumar - ICT Instructor, Web Developer & Digital Professional based in Palamu, Jharkhand.">
+  <meta name="author" content="Abhishek Kumar">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Abhishek Kumar | Portfolio & Profile">
+  <meta property="og:description" content="ICT Instructor, Web Developer & Digital Professional based in Palamu, Jharkhand.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://lh3.googleusercontent.com/d/1XSPKDPJZ2ZooJrHEOzrpg1iCdFsvzqp-">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=Cinzel:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abhishek Kumar",
+    "jobTitle": "ICT Instructor & Web Developer",
+    "telephone": "+916202299293",
+    "email": "abhishekkumar016cs02@gmail.com",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "EDIQUE SOLUTION PVT LTD",
+      "subOrganization": {
+        "@type": "EducationalOrganization",
+        "name": "PM SHRI Upgraded High School Karkatta"
+      }
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Palamu",
+      "addressRegion": "Jharkhand",
+      "addressCountry": "India"
+    }
+  }
+  </script>
+
+  <style>
+    /* ---------------- CSS RESET & THEME VARIABLES ---------------- */
+    :root {
+      --bg-primary: #060814;
+      --bg-secondary: #0b1126;
+      --bg-card: rgba(14, 21, 44, 0.75);
+      --bg-card-hover: rgba(22, 33, 68, 0.88);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-glow: rgba(56, 189, 248, 0.35);
+      
+      --accent-cyan: #38bdf8;
+      --accent-cyan-glow: rgba(56, 189, 248, 0.4);
+      --accent-violet: #818cf8;
+      --accent-magenta: #ec4899;
+      --accent-gold: #f59e0b;
+      --accent-gold-glow: rgba(245, 158, 11, 0.35);
+      --accent-emerald: #10b981;
+      
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-display: 'Space Grotesk', system-ui, sans-serif;
+      --font-royal: 'Cinzel', serif;
+      
+      --transition-smooth: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-full: 9999px;
+      
+      --shadow-glass: 0 10px 35px 0 rgba(0, 0, 0, 0.5);
+      --container-max: 1220px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--bg-primary);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--text-primary);
+      background-color: var(--bg-primary);
+      background-image: 
+        radial-gradient(circle at 10% 15%, rgba(56, 189, 248, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 90% 40%, rgba(236, 72, 153, 0.1) 0%, transparent 45%),
+        radial-gradient(circle at 50% 85%, rgba(129, 140, 248, 0.1) 0%, transparent 50%),
+        linear-gradient(to bottom, #060814, #0a1024, #060814);
+      background-attachment: fixed;
+      line-height: 1.65;
+      overflow-x: hidden;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background: var(--accent-cyan);
+      color: #040814;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ---------------- UNIQUE CYBER-PORTAL PRELOADER ---------------- */
+    #preloader {
+      position: fixed;
+      inset: 0;
+      background: #04060d;
+      z-index: 999999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.6s ease;
+    }
+    .portal-spinner {
+      position: relative;
+      width: 80px;
+      height: 80px;
+    }
+    .portal-spinner span {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 3px solid transparent;
+      animation: rotateRing 2s cubic-bezier(0.68, -0.55, 0.27, 1.55) infinite;
+    }
+    .portal-spinner span:nth-child(1) {
+      border-top-color: var(--accent-cyan);
+      border-right-color: var(--accent-cyan);
+    }
+    .portal-spinner span:nth-child(2) {
+      inset: 8px;
+      border-bottom-color: var(--accent-magenta);
+      border-left-color: var(--accent-magenta);
+      animation-duration: 1.5s;
+      animation-direction: reverse;
+    }
+    .portal-spinner span:nth-child(3) {
+      inset: 16px;
+      border-top-color: var(--accent-violet);
+      animation-duration: 2.5s;
+    }
+    @keyframes rotateRing {
+      to { transform: rotate(360deg); }
+    }
+    .preloader-glow-text {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 4px;
+      background: linear-gradient(90deg, #38bdf8, #ec4899, #818cf8, #38bdf8);
+      background-size: 300% 100%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: textGradientShift 3s linear infinite;
+      text-transform: uppercase;
+    }
+    @keyframes textGradientShift {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 300% 50%; }
+    }
+
+    /* ---------------- SCROLL PROGRESS BAR ---------------- */
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3.5px;
+      width: 0%;
+      background: linear-gradient(90deg, #38bdf8, #818cf8, #ec4899, #f59e0b);
+      background-size: 200% 100%;
+      animation: progressGlow 3s ease infinite alternate;
+      z-index: 100001;
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.8);
+      transition: width 0.1s ease-out;
+    }
+    @keyframes progressGlow {
+      0% { filter: hue-rotate(0deg); }
+      100% { filter: hue-rotate(60deg); }
+    }
+
+    /* ---------------- LAYOUT & CARDS ---------------- */
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      padding: 6.5rem 0;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 3.8rem auto;
+    }
+    .section-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 0.35rem 1.1rem;
+      border-radius: var(--radius-full);
+      margin-bottom: 1rem;
+    }
+    .section-badge.gold {
+      color: var(--accent-gold);
+      background: rgba(245, 158, 11, 0.1);
+      border-color: rgba(245, 158, 11, 0.3);
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 3.8vw, 2.9rem);
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.25;
+      margin-bottom: 1rem;
+    }
+    .section-desc {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #ffffff 10%, #38bdf8 50%, #c084fc 80%, #f472b6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .glass-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 2.2rem;
+      transition: var(--transition-smooth);
+      position: relative;
+      overflow: hidden;
+    }
+    .glass-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.08), transparent 70%);
+      pointer-events: none;
+    }
+    .glass-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-glow);
+      transform: translateY(-6px);
+      box-shadow: 0 18px 40px -10px rgba(56, 189, 248, 0.22);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      padding: 0.9rem 1.85rem;
+      font-size: 0.96rem;
+      font-weight: 600;
+      border-radius: var(--radius-full);
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      border: none;
+      outline: none;
+      font-family: var(--font-sans);
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #8b5cf6, #ec4899);
+      background-size: 200% 200%;
+      color: #ffffff;
+      box-shadow: 0 4px 22px rgba(56, 189, 248, 0.35);
+      animation: btnGlowMove 4s ease infinite alternate;
+    }
+    @keyframes btnGlowMove {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+    .btn-primary:hover {
+      box-shadow: 0 6px 30px rgba(236, 72, 153, 0.5);
+      transform: translateY(-2px) scale(1.02);
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(10px);
+    }
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+      transform: translateY(-2px);
+    }
+
+    /* ---------------- HEADER / NAVBAR & FULL LOGO ---------------- */
+    #navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 78px;
+      z-index: 10000;
+      transition: var(--transition-smooth);
+      border-bottom: 1px solid transparent;
+    }
+    #navbar.scrolled {
+      background: rgba(6, 8, 20, 0.92);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom-color: var(--border-subtle);
+      height: 70px;
+      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    /* Full Name Logo with Dynamic Color Gradient Animation */
+    .brand-logo {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      line-height: 1.1;
+    }
+    .brand-full-name {
+      font-family: var(--font-display);
+      font-size: clamp(1.15rem, 2vw, 1.45rem);
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #38bdf8, #818cf8, #f472b6, #fbbf24, #38bdf8);
+      background-size: 300% 100%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: logoGradient 5s ease-in-out infinite alternate;
+      display: inline-block;
+    }
+    @keyframes logoGradient {
+      0% { background-position: 0% 50%; filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.5)); }
+      50% { background-position: 100% 50%; filter: drop-shadow(0 0 10px rgba(244, 114, 182, 0.6)); }
+      100% { background-position: 0% 50%; filter: drop-shadow(0 0 8px rgba(251, 191, 36, 0.5)); }
+    }
+    .brand-sub {
+      font-size: 0.62rem;
+      letter-spacing: 3px;
+      color: var(--text-secondary);
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      list-style: none;
+    }
+    .nav-link {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: var(--transition-smooth);
+      position: relative;
+      padding: 0.3rem 0;
+    }
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--accent-cyan);
+    }
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-violet));
+      box-shadow: 0 0 8px var(--accent-cyan);
+      border-radius: 2px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .lang-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      padding: 0.4rem 0.85rem;
+      border-radius: var(--radius-full);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+    .lang-btn:hover {
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+    }
+    .lang-btn .active-lang {
+      color: var(--accent-cyan);
+      font-weight: 700;
+    }
+
+    .hamburger-btn {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      width: 42px;
+      height: 42px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      padding: 0;
+      transition: var(--transition-smooth);
+    }
+    .hamburger-line {
+      width: 20px;
+      height: 2px;
+      background-color: var(--text-primary);
+      transition: var(--transition-smooth);
+    }
+    .hamburger-btn.open .line-1 { transform: translateY(7px) rotate(45deg); }
+    .hamburger-btn.open .line-2 { opacity: 0; }
+    .hamburger-btn.open .line-3 { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      position: fixed;
+      top: 78px;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(6, 8, 20, 0.98);
+      backdrop-filter: blur(22px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      list-style: none;
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 9999;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .mobile-menu.open {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: all;
+    }
+    .mobile-menu .nav-link {
+      font-size: 1.25rem;
+      font-weight: 600;
+    }
+
+    /* ---------------- HERO SECTION ---------------- */
+    #home {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 7.5rem;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: 3.5rem;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      padding: 0.4rem 1.1rem;
+      border-radius: var(--radius-full);
+      margin-bottom: 1.5rem;
+    }
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--accent-cyan);
+      border-radius: 50%;
+      box-shadow: 0 0 12px var(--accent-cyan);
+      animation: pulse-dot 2s infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.3; transform: scale(0.8); }
+    }
+
+    .hero-name {
+      font-family: var(--font-display);
+      font-size: clamp(2.3rem, 4.4vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.15rem, 2vw, 1.45rem);
+      font-weight: 600;
+      color: var(--accent-violet);
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .hero-intro {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 2.2rem;
+      max-width: 580px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    /* Hero Image Glass Frame & Floating Animation */
+    .hero-image-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-glow-blob {
+      position: absolute;
+      width: 340px;
+      height: 340px;
+      background: radial-gradient(circle, var(--accent-cyan-glow) 0%, rgba(236, 72, 153, 0.25) 50%, transparent 75%);
+      filter: blur(55px);
+      z-index: 1;
+      animation: blob-float 9s ease-in-out infinite alternate;
+    }
+    @keyframes blob-float {
+      0% { transform: scale(0.9) translate(-12px, -12px); }
+      100% { transform: scale(1.15) translate(18px, 18px); }
+    }
+
+    .profile-card {
+      position: relative;
+      z-index: 2;
+      width: 330px;
+      height: 410px;
+      border-radius: var(--radius-lg);
+      padding: 10px;
+      background: rgba(14, 21, 44, 0.75);
+      border: 1px solid var(--border-glow);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: var(--shadow-glass), 0 0 40px rgba(56, 189, 248, 0.2);
+      animation: float-card 6s ease-in-out infinite;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    @keyframes float-card {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-14px); }
+    }
+
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: calc(var(--radius-lg) - 4px);
+      display: block;
+      transition: var(--transition-smooth);
+    }
+    .profile-fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      border-radius: calc(var(--radius-lg) - 4px);
+      background: linear-gradient(135deg, #0e172f, #1e1b4b);
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem;
+    }
+    .profile-fallback-avatar {
+      width: 90px;
+      height: 90px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 2px solid var(--accent-cyan);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      margin-bottom: 1rem;
+    }
+
+    .floating-chip {
+      position: absolute;
+      z-index: 3;
+      background: rgba(10, 15, 32, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-glow);
+      padding: 0.65rem 1.1rem;
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+    }
+    .chip-1 { bottom: 20px; left: -20px; }
+    .chip-2 { top: 30px; right: -20px; }
+    .chip-icon { font-size: 1.1rem; color: var(--accent-cyan); }
+    .chip-title { font-size: 0.78rem; font-weight: 700; color: var(--text-primary); }
+    .chip-subtitle { font-size: 0.7rem; color: var(--text-secondary); }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 500;
+      animation: bounce 2s infinite;
+      transition: var(--transition-smooth);
+    }
+    .scroll-indicator:hover { color: var(--accent-cyan); }
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% { transform: translate(-50%, 0); }
+      40% { transform: translate(-50%, -8px); }
+      60% { transform: translate(-50%, -4px); }
+    }
+
+    /* ---------------- ABOUT SECTION ---------------- */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .about-story {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      line-height: 1.8;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+    .about-story strong { color: var(--text-primary); }
+
+    .about-cards-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .highlight-card {
+      padding: 1.6rem;
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .highlight-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-cyan);
+      margin-bottom: 0.4rem;
+    }
+    .highlight-title {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .highlight-desc {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* ---------------- SKILLS SECTION ---------------- */
+    .skills-categories-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .skill-category-card { padding: 2rem 1.8rem; }
+    .skill-cat-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 1rem;
+    }
+    .skill-cat-icon { color: var(--accent-cyan); }
+    .skill-cat-title {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .skill-tag {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      padding: 0.45rem 0.9rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.86rem;
+      color: var(--text-primary);
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: var(--transition-smooth);
+    }
+    .skill-tag:hover {
+      background: rgba(56, 189, 248, 0.12);
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+      transform: translateY(-2px);
+    }
+
+    /* ---------------- TIMELINES (EXP & EDU) ---------------- */
+    .timeline-container {
+      position: relative;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+    .timeline-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 20px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--accent-cyan), var(--accent-violet), var(--accent-magenta), transparent);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 54px;
+      margin-bottom: 2.5rem;
+    }
+    .timeline-item:last-child { margin-bottom: 0; }
+    .timeline-dot {
+      position: absolute;
+      left: 13px;
+      top: 6px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--bg-primary);
+      border: 3px solid var(--accent-cyan);
+      box-shadow: 0 0 12px var(--accent-cyan);
+      z-index: 2;
+    }
+    .timeline-dot.gold-dot {
+      border-color: var(--accent-gold);
+      box-shadow: 0 0 12px var(--accent-gold);
+    }
+
+    .timeline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.4rem;
+    }
+    .timeline-role {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .timeline-date {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.08);
+      padding: 0.2rem 0.75rem;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+    }
+    .timeline-company {
+      font-size: 0.98rem;
+      color: var(--accent-violet);
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+    .timeline-loc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .timeline-duties {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+    .timeline-duties li {
+      position: relative;
+      padding-left: 1.3rem;
+    }
+    .timeline-duties li::before {
+      content: '▹';
+      position: absolute;
+      left: 0;
+      color: var(--accent-cyan);
+      font-weight: bold;
+    }
+
+    .edu-score-badge {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent-emerald);
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--radius-full);
+      margin-top: 0.6rem;
+    }
+
+    /* ---------------- FAMILY / MATRIMONIAL BIO-DATA SECTION ---------------- */
+    #family {
+      background: radial-gradient(circle at 50% 30%, rgba(245, 158, 11, 0.05), transparent 70%);
+    }
+
+    .family-meta-card {
+      margin-bottom: 2.5rem;
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      background: linear-gradient(135deg, rgba(20, 26, 45, 0.85), rgba(15, 23, 42, 0.75));
+    }
+    .family-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      text-align: center;
+    }
+    .family-meta-item {
+      padding: 1rem;
+      border-right: 1px solid var(--border-subtle);
+    }
+    .family-meta-item:last-child { border-right: none; }
+    .family-meta-val {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--accent-gold);
+    }
+    .family-meta-lbl {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .family-tree-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+    }
+
+    .family-card {
+      border-top: 3px solid var(--accent-gold);
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+    .family-generation-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    .family-member-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 0.8rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .family-member-row:last-child { border-bottom: none; }
+    .family-member-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-gold);
+      flex-shrink: 0;
+    }
+    .family-member-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .family-member-relation {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent-violet);
+      margin-bottom: 2px;
+    }
+    .family-member-details {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* ---------------- PROJECTS SECTION ---------------- */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+    }
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+    .project-top { margin-bottom: 1.5rem; }
+    .project-type-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 0.6rem;
+      display: block;
+    }
+    .project-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.75rem;
+    }
+    .project-desc {
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+      line-height: 1.6;
+    }
+    .project-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 1rem;
+      margin-top: 1.5rem;
+    }
+    .project-tags-mini {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+    .project-tag-pill {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.04);
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+    }
+    .project-link-btn {
+      color: var(--accent-cyan);
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      transition: var(--transition-smooth);
+    }
+    .project-link-btn:hover {
+      color: #ffffff;
+      transform: translateX(3px);
+    }
+
+    /* ---------------- SERVICES SECTION ---------------- */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .service-card { padding: 1.8rem; }
+    .service-icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.15), rgba(129, 140, 248, 0.15));
+      border: 1px solid var(--border-glow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-cyan);
+      margin-bottom: 1.2rem;
+    }
+    .service-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: var(--text-primary);
+    }
+    .service-desc {
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      line-height: 1.55;
+    }
+
+    /* ---------------- CONTACT SECTION ---------------- */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .contact-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.2rem;
+      padding: 1.4rem;
+      border-radius: var(--radius-md);
+    }
+    .contact-item-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-cyan);
+      flex-shrink: 0;
+    }
+    .contact-item-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      margin-bottom: 0.2rem;
+    }
+    .contact-item-val {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      word-break: break-all;
+    }
+    .contact-val-row {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+    .copy-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.75rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+    .copy-btn:hover {
+      background: var(--accent-cyan);
+      color: #05070e;
+      border-color: var(--accent-cyan);
+    }
+
+    .contact-action-card {
+      padding: 2.5rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+    .action-card-title {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+    .action-card-desc {
+      color: var(--text-secondary);
+      max-width: 420px;
+      font-size: 0.95rem;
+    }
+    .action-buttons-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      width: 100%;
+    }
+    .btn-wa {
+      background: #25d366;
+      color: #ffffff;
+      box-shadow: 0 4px 18px rgba(37, 211, 102, 0.35);
+    }
+    .btn-wa:hover {
+      background: #20bd5a;
+      box-shadow: 0 6px 26px rgba(37, 211, 102, 0.55);
+      transform: translateY(-2px);
+    }
+
+    /* ---------------- FLOATING BUTTONS ---------------- */
+    .floating-stack {
+      position: fixed;
+      right: 1.5rem;
+      bottom: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      z-index: 9990;
+    }
+    .float-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      background: rgba(14, 21, 44, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-glow);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      position: relative;
+    }
+    .float-btn:hover { transform: translateY(-4px) scale(1.06); }
+    .float-btn-wa {
+      background: #25d366;
+      border-color: #25d366;
+      box-shadow: 0 4px 18px rgba(37, 211, 102, 0.45);
+    }
+    .float-btn-wa:hover { background: #1eb956; }
+    .float-btn-call {
+      background: #0284c7;
+      border-color: #38bdf8;
+      box-shadow: 0 4px 18px rgba(56, 189, 248, 0.45);
+    }
+    .float-btn-call:hover { background: #0369a1; }
+    .float-btn-email {
+      background: #8b5cf6;
+      border-color: #c084fc;
+      box-shadow: 0 4px 18px rgba(139, 92, 246, 0.45);
+    }
+    .float-btn-email:hover { background: #7c3aed; }
+
+    #back-to-top {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: var(--transition-smooth);
+      background: rgba(14, 21, 44, 0.95);
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+    }
+    #back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .float-btn::before {
+      content: attr(data-tooltip);
+      position: absolute;
+      right: 58px;
+      background: rgba(8, 12, 26, 0.96);
+      border: 1px solid var(--border-subtle);
+      color: #ffffff;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition-smooth);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .float-btn:hover::before {
+      opacity: 1;
+      transform: translateX(-4px);
+    }
+
+    /* ---------------- FOOTER ---------------- */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      background: #04060e;
+      padding: 4.5rem 0 2rem 0;
+    }
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3.5rem;
+    }
+    .footer-brand-desc {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      line-height: 1.65;
+      margin-top: 1rem;
+      max-width: 380px;
+    }
+    .footer-col-title {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 1.2rem;
+    }
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+    .footer-links a {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      transition: var(--transition-smooth);
+    }
+    .footer-links a:hover {
+      color: var(--accent-cyan);
+      transform: translateX(3px);
+      display: inline-block;
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    /* ---------------- UNIQUE SCROLL ANIMATIONS ---------------- */
+    .fade-up-init {
+      opacity: 0;
+      transform: translateY(32px) scale(0.98);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .fade-up-init.in-view {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, ::before, ::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .fade-up-init {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+    /* ---------------- RESPONSIVE MEDIA QUERIES ---------------- */
+    @media (max-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 3.5rem;
+      }
+      .hero-badge, .hero-subtitle { justify-content: center; }
+      .hero-intro { margin-left: auto; margin-right: auto; }
+      .hero-actions { justify-content: center; }
+      .about-grid { grid-template-columns: 1fr; }
+      .contact-layout { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 4.5rem 0; }
+      .nav-links { display: none; }
+      .hamburger-btn { display: flex; }
+      .about-cards-grid { grid-template-columns: 1fr; }
+      .profile-card { width: 280px; height: 350px; }
+      .chip-1 { left: -10px; bottom: 10px; }
+      .chip-2 { right: -10px; top: 20px; }
+      .family-meta-item { border-right: none; border-bottom: 1px solid var(--border-subtle); }
+      .family-meta-item:last-child { border-bottom: none; }
+      .floating-stack { right: 1rem; bottom: 1.25rem; gap: 0.65rem; }
+      .float-btn { width: 44px; height: 44px; }
+      .float-btn::before { display: none; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-name { font-size: 2.1rem; }
+      .profile-card { width: 250px; height: 320px; }
+      .action-buttons-group { flex-direction: column; width: 100%; }
+      .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Dynamic Cyber Portal Preloader -->
+  <div id="preloader" aria-hidden="true">
+    <div class="portal-spinner">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="preloader-glow-text">Abhishek Kumar</div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav id="navbar" aria-label="Main Navigation">
+      <div class="container nav-container">
+        <!-- Full Name Logo with Gradient Animation -->
+        <a href="#home" class="brand-logo" aria-label="Abhishek Kumar Portfolio">
+          <span class="brand-full-name">ABHISHEK KUMAR</span>
+          <span class="brand-sub">ICT Instructor & Web Dev</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active" data-i18n="navHome">Home</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="navAbout">About</a></li>
+          <li><a href="#skills" class="nav-link" data-i18n="navSkills">Skills</a></li>
+          <li><a href="#experience" class="nav-link" data-i18n="navExp">Experience</a></li>
+          <li><a href="#education" class="nav-link" data-i18n="navEdu">Education</a></li>
+          <li><a href="#family" class="nav-link" data-i18n="navFamily">Family & Bio-Data</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="navProjects">Projects</a></li>
+          <li><a href="#services" class="nav-link" data-i18n="navServices">Services</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="navContact">Contact</a></li>
+        </ul>
+
+        <!-- Action Area (Language & Mobile Toggle) -->
+        <div class="nav-actions">
+          <button id="lang-switch-btn" class="lang-btn" aria-label="Switch Language" title="Toggle English / Hindi">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <span id="lang-display"><span class="active-lang">EN</span> | HI</span>
+          </button>
+
+          <button id="hamburger-btn" class="hamburger-btn" aria-label="Open Navigation Menu" aria-expanded="false">
+            <span class="hamburger-line line-1"></span>
+            <span class="hamburger-line line-2"></span>
+            <span class="hamburger-line line-3"></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <ul id="mobile-menu" class="mobile-menu" aria-label="Mobile Navigation">
+    <li><a href="#home" class="nav-link mobile-nav-item" data-i18n="navHome">Home</a></li>
+    <li><a href="#about" class="nav-link mobile-nav-item" data-i18n="navAbout">About</a></li>
+    <li><a href="#skills" class="nav-link mobile-nav-item" data-i18n="navSkills">Skills</a></li>
+    <li><a href="#experience" class="nav-link mobile-nav-item" data-i18n="navExp">Experience</a></li>
+    <li><a href="#education" class="nav-link mobile-nav-item" data-i18n="navEdu">Education</a></li>
+    <li><a href="#family" class="nav-link mobile-nav-item" data-i18n="navFamily">Family & Bio-Data</a></li>
+    <li><a href="#projects" class="nav-link mobile-nav-item" data-i18n="navProjects">Projects</a></li>
+    <li><a href="#services" class="nav-link mobile-nav-item" data-i18n="navServices">Services</a></li>
+    <li><a href="#contact" class="nav-link mobile-nav-item" data-i18n="navContact">Contact</a></li>
+  </ul>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- ---------------- 1. HERO SECTION ---------------- -->
+    <section id="home">
+      <div class="container hero-grid">
+        <!-- Hero Text -->
+        <div class="hero-content fade-up-init">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            <span data-i18n="heroBadge">ICT Instructor • Web Developer • Digital Professional</span>
+          </div>
+
+          <h1 class="hero-name">
+            <span data-i18n="heroGreeting">Hi, I'm</span> <span class="gradient-text">Abhishek Kumar</span>
+          </h1>
+
+          <div class="hero-subtitle">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            <span data-i18n="heroTagline">Building Digital Skills. Creating Practical Solutions.</span>
+          </div>
+
+          <p class="hero-intro" data-i18n="heroIntro">
+            Empowering students and communities through ICT education, modern web technologies, and reliable digital services across Jharkhand, India.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="btnExplore">Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#family" class="btn btn-secondary" data-i18n="btnBioData">Family Bio-Data</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="btnContact">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="hero-image-wrap fade-up-init">
+          <div class="hero-glow-blob" aria-hidden="true"></div>
+
+          <div class="profile-card">
+            <img id="profile-img-element" class="profile-img" alt="Abhishek Kumar - ICT Instructor and Web Developer" loading="lazy">
+            <div id="profile-fallback-element" class="profile-fallback" aria-hidden="true">
+              <div class="profile-fallback-avatar">AK</div>
+              <h3 style="font-size:1.1rem; color:#fff; margin-bottom:4px;">Abhishek Kumar</h3>
+              <p style="font-size:0.8rem; color:var(--text-secondary);">ICT Instructor & Web Dev</p>
+            </div>
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="floating-chip chip-1">
+            <div class="chip-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div>
+              <div class="chip-title" data-i18n="chip1Title">ICT Educator</div>
+              <div class="chip-subtitle" data-i18n="chip1Sub">PM SHRI High School</div>
+            </div>
+          </div>
+
+          <div class="floating-chip chip-2">
+            <div class="chip-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <div>
+              <div class="chip-title" data-i18n="chip2Title">Web & Tech</div>
+              <div class="chip-subtitle" data-i18n="chip2Sub">Solutions & Content</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span data-i18n="scrollText">Scroll to explore</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="7 13 12 18 17 13"/><polyline points="7 6 12 11 17 6"/></svg>
+      </a>
+    </section>
+
+    <!-- ---------------- 2. ABOUT SECTION ---------------- -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header fade-up-init">
+          <span class="section-badge" data-i18n="aboutBadge">Professional Profile</span>
+          <h2 class="section-title" data-i18n="aboutTitle">Dedicated to Digital Literacy & Practical Technology</h2>
+          <p class="section-desc" data-i18n="aboutSubtitle">Bridging the gap between computer science theory and real-world execution.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story fade-up-init">
+            <p data-i18n="aboutP1">
+              I am an <strong>ICT Instructor, Web Developer, and Digital Professional</strong> based in Palamu, Jharkhand. My passion lies at the intersection of technology education and web engineering—empowering learners with foundational digital skills while crafting efficient, accessible web solutions.
+            </p>
+            <p data-i18n="aboutP2">
+              Currently serving as an ICT Instructor at <strong>PM SHRI Upgraded High School Karkatta</strong> through EDIQUE SOLUTION PVT LTD, I lead computer lab sessions, train students in digital tools, and promote technology-enabled learning environments.
+            </p>
+            <p data-i18n="aboutP3">
+              With a solid educational foundation comprising a <strong>Polytechnic in Computer Science Engineering (75.94%)</strong> and a <strong>BBA (66.58%)</strong>, I combine technical precision with structured management perspective. I am continually advancing my academic horizon through my ongoing <strong>M.Com</strong> degree.
+            </p>
+          </div>
+
+          <div class="about-cards-grid">
+            <div class="glass-card highlight-card fade-up-init">
+              <div class="highlight-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+              <h3 class="highlight-title" data-i18n="hl1Title">ICT & Digital Education</h3>
+              <p class="highlight-desc" data-i18n="hl1Desc">Delivering structured digital literacy curricula and hands-on laboratory experiences to school students.</p>
+            </div>
+
+            <div class="glass-card highlight-card fade-up-init">
+              <div class="highlight-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              </div>
+              <h3 class="highlight-title" data-i18n="hl2Title">Web Development</h3>
+              <p class="highlight-desc" data-i18n="hl2Desc">Building clean, standards-compliant websites with HTML, CSS, JavaScript, PHP, and modern tools.</p>
+            </div>
+
+            <div class="glass-card highlight-card fade-up-init">
+              <div class="highlight-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <h3 class="highlight-title" data-i18n="hl3Title">Digital Services</h3>
+              <p class="highlight-desc" data-i18n="hl3Desc">Assisting citizens, students, and businesses with digital paperwork, portals, and online services.</p>
+            </div>
+
+            <div class="glass-card highlight-card fade-up-init">
+              <div class="highlight-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <h3 class="highlight-title" data-i18n="hl4Title">Technology & AI</h3>
+              <p class="highlight-desc" data-i18n="hl4Desc">Leveraging AI productivity tools, prompt techniques, and automation to streamline workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------- 3. SKILLS SECTION ---------------- -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header fade-up-init">
+          <span class="section-badge" data-i18n="skillsBadge">Capabilities</span>
+          <h2 class="section-title" data-i18n="skillsTitle">Skills & Technical Competencies</h2>
+          <p class="section-desc" data-i18n="skillsSubtitle">Practical competencies honed across computer science labs, web projects, and classroom training.</p>
+        </div>
+
+        <div class="skills-categories-grid">
+          <div class="glass-card skill-category-card fade-up-init">
+            <div class="skill-cat-header">
+              <svg class="skill-cat-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <h3 class="skill-cat-title" data-i18n="catTech">Technical Skills</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">PHP</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">Python (Basics)</span>
+              <span class="skill-tag">WordPress</span>
+              <span class="skill-tag">Git & GitHub</span>
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">Computer Networking</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-category-card fade-up-init">
+            <div class="skill-cat-header">
+              <svg class="skill-cat-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              <h3 class="skill-cat-title" data-i18n="catOffice">Office & Productivity</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">MS Word & Excel</span>
+              <span class="skill-tag">MS PowerPoint</span>
+              <span class="skill-tag">LibreOffice Suite</span>
+              <span class="skill-tag">Google Docs & Sheets</span>
+              <span class="skill-tag">Google Workspace</span>
+              <span class="skill-tag">Digital Documentation</span>
+              <span class="skill-tag">Data Entry & Records</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-category-card fade-up-init">
+            <div class="skill-cat-header">
+              <svg class="skill-cat-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              <h3 class="skill-cat-title" data-i18n="catAI">Digital & AI Tools</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Generative AI Tools</span>
+              <span class="skill-tag">Prompt Engineering</span>
+              <span class="skill-tag">Digital Content Creation</span>
+              <span class="skill-tag">CMS Management</span>
+              <span class="skill-tag">Basic Search Optimization</span>
+              <span class="skill-tag">Canva Graphics</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-category-card fade-up-init">
+            <div class="skill-cat-header">
+              <svg class="skill-cat-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <h3 class="skill-cat-title" data-i18n="catProf">Professional</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">ICT Instruction</span>
+              <span class="skill-tag">Curriculum Delivery</span>
+              <span class="skill-tag">Student Mentorship</span>
+              <span class="skill-tag">Clear Communication</span>
+              <span class="skill-tag">Problem Solving</span>
+              <span class="skill-tag">Lab Troubleshooting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------- 4. EXPERIENCE SECTION ---------------- -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header fade-up-init">
+          <span class="section-badge" data-i18n="expBadge">Career Track</span>
+          <h2 class="section-title" data-i18n="expTitle">Professional Experience</h2>
+          <p class="section-desc" data-i18n="expSubtitle">Fostering digital empowerment and technology learning in government high school laboratories.</p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-item fade-up-init">
+            <div class="timeline-dot"></div>
+            <div class="glass-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role" data-i18n="expRole">ICT Instructor</h3>
+                <span class="timeline-date" data-i18n="expDates">Nov 2022 — Present</span>
+              </div>
+              <div class="timeline-company" data-i18n="expCompany">EDIQUE SOLUTION PVT LTD</div>
+              <div class="timeline-loc">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="expLocation">PM SHRI Upgraded High School Karkatta, Palamu, Jharkhand</span>
+              </div>
+              <ul class="timeline-duties">
+                <li data-i18n="expDuty1">Delivering structured ICT curriculum, computer education, and practical sessions for secondary students.</li>
+                <li data-i18n="expDuty2">Maintaining computer laboratory systems, ensuring software readiness, and troubleshooting hardware/OS issues.</li>
+                <li data-i18n="expDuty3">Guiding students in keyboard skills, office automation software, internet safety, and digital literacy basics.</li>
+                <li data-i18n="expDuty4">Coordinating technology-assisted classroom activities and digital assessments for school evaluations.</li>
+                <li data-i18n="expDuty5">Supporting school administrative staff with educational portal submissions and digital documentation.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------- 5. EDUCATION SECTION (WITH MATRICULATION AT BOTTOM) ---------------- -->
+    <section id="education">
+      <div class="container">
+        <div class="section-header fade-up-init">
+          <span class="section-badge" data-i18n="eduBadge">Academics</span>
+          <h2 class="section-title" data-i18n="eduTitle">Education & Qualifications</h2>
+          <p class="section-desc" data-i18n="eduSubtitle">A blend of computer engineering foundation, management concepts, and strong scholastic excellence.</p>
+        </div>
+
+        <div class="timeline-container">
+          <!-- M.Com -->
+          <div class="timeline-item fade-up-init">
+            <div class="timeline-dot"></div>
+            <div class="glass-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role" data-i18n="edu1Degree">Master of Commerce (M.Com)</h3>
+                <span class="timeline-date" data-i18n="edu1Status">Pursuing</span>
+              </div>
+              <div class="timeline-company" data-i18n="edu1Inst">Higher Postgraduate Studies</div>
+              <p style="color:var(--text-secondary); font-size:0.92rem; margin-top:0.4rem;" data-i18n="edu1Desc">
+                Advancing analytical, financial, and organizational management expertise.
+              </p>
+            </div>
+          </div>
+
+          <!-- BBA -->
+          <div class="timeline-item fade-up-init">
+            <div class="timeline-dot"></div>
+            <div class="glass-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role" data-i18n="edu2Degree">Bachelor of Business Administration (BBA)</h3>
+                <span class="timeline-date">Graduated</span>
+              </div>
+              <div class="timeline-company" data-i18n="edu2Inst">SSJSN College Garhwa • Nilamber Pitamber University</div>
+              <p style="color:var(--text-secondary); font-size:0.92rem; margin-top:0.4rem;" data-i18n="edu2Desc">
+                Covered business management, communications, data analysis, and professional organizational skills.
+              </p>
+              <div>
+                <span class="edu-score-badge" data-i18n="edu2Score">Score: 66.58%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Polytechnic -->
+          <div class="timeline-item fade-up-init">
+            <div class="timeline-dot"></div>
+            <div class="glass-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role" data-i18n="edu3Degree">Polytechnic in Computer Science & Engineering</h3>
+                <span class="timeline-date">Completed</span>
+              </div>
+              <div class="timeline-company" data-i18n="edu3Inst">Diploma Engineering Institute</div>
+              <p style="color:var(--text-secondary); font-size:0.92rem; margin-top:0.4rem;" data-i18n="edu3Desc">
+                Comprehensive technical training in computer fundamentals, programming, DBMS, OS, and networking.
+              </p>
+              <div>
+                <span class="edu-score-badge" data-i18n="edu3Score">Score: 75.94% (First Division)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ADCA -->
+          <div class="timeline-item fade-up-init">
+            <div class="timeline-dot"></div>
+            <div class="glass-card">
+              <div class="timeline-header">
+                <h3 class="timeline-role" data-i18n="edu4Degree">ADCA (Advance Diploma in Computer Applications)</h3>
+                <span class="timeline-date">Completed</span>
+              </div>
+              <div class="timeline-company" data-i18n="edu4Inst">Computer Applications Training</div>
+              <p style="color:var(--text-secondary); font-size:0.92rem; margin-top:0.4rem;" data-i18n="edu4Desc">
+                Extensive practical coursework in office suites, internet tools, accounting basics, and digital workflow systems.
+              </p>
+            </div>
+          </div>
+
+          <!-- Matriculation (Bottom of ADCA) -->
+          <div class="timeline-item fade-up-init">
+            <div class="timeline-dot gold-dot"></div>
+            <div class="glass-card" style="border-left: 3px solid var(--accent-gold);">
+              <div class="timeline-header">
+                <h3 class="timeline-role" data-i18n="edu5Degree">Matriculation (10th Standard)</h3>
+                <span class="timeline-date" style="color:var(--accent-gold); border-color:rgba(245, 158, 11, 0.3); background:rgba(245, 158, 11, 0.08);">JAC Board</span>
+              </div>
+              <div class="timeline-company" style="color:var(--accent-gold);" data-i18n="edu5Inst">Kisan High School Oria</div>
+              <p style="color:var(--text-secondary); font-size:0.92rem; margin-top:0.4rem;" data-i18n="edu5Desc">
+                Foundational high school education completed under Jharkhand Academic Council (JAC Board) with outstanding academic performance.
+              </p>
+              <div>
+                <span class="edu-score-badge" style="color:var(--accent-gold); border-color:rgba(245, 158, 11, 0.35); background:rgba(245, 158, 11, 0.12);" data-i18n="edu5Score">Score: 83.00% (Distinction)</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------- 6. FAMILY & MARRIAGE BIO-DATA SECTION ---------------- -->
+    <section id="family">
+      <div class="container">
+        <div class="section-header fade-up-init">
+          <span class="section-badge gold" data-i18n="famBadge">Personal & Family Bio-Data</span>
+          <h2 class="section-title" data-i18n="famTitle">Family Background & Profile</h2>
+          <p class="section-desc" data-i18n="famSubtitle">A respectful, close-knit family with strong cultural roots, educational standing, and patriotic service values.</p>
+        </div>
+
+        <!-- Family Overview Banner -->
+        <div class="glass-card family-meta-card fade-up-init">
+          <div class="family-meta-grid">
+            <div class="family-meta-item">
+              <div class="family-meta-val">8</div>
+              <div class="family-meta-lbl" data-i18n="famTotal">Total Family Members</div>
+            </div>
+            <div class="family-meta-item">
+              <div class="family-meta-val">Palamu</div>
+              <div class="family-meta-lbl" data-i18n="famNative">Native Region (Jharkhand)</div>
+            </div>
+            <div class="family-meta-item">
+              <div class="family-meta-val">Indian Navy</div>
+              <div class="family-meta-lbl" data-i18n="famPride">Family Pride & Service</div>
+            </div>
+            <div class="family-meta-item">
+              <div class="family-meta-val">Values</div>
+              <div class="family-meta-lbl" data-i18n="famCulture">Culture & Integrity</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Family Members Hierarchy Cards -->
+        <div class="family-tree-grid">
+          <!-- Grandparents Card -->
+          <div class="glass-card family-card fade-up-init">
+            <span class="family-generation-tag" data-i18n="famG1Tag">Grandparents (बुजुर्ग / अभिभावक)</span>
+
+            <!-- Grandfather -->
+            <div class="family-member-row">
+              <div class="family-member-avatar">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div>
+                <div class="family-member-name">Thakur Saw</div>
+                <div class="family-member-relation" data-i18n="famGF">Grandfather (दादाजी)</div>
+                <div class="family-member-details" data-i18n="famGDesc">Respected family elder and patriarch.</div>
+              </div>
+            </div>
+
+            <!-- Grandmother -->
+            <div class="family-member-row">
+              <div class="family-member-avatar">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+              </div>
+              <div>
+                <div class="family-member-name">Bacho Devi</div>
+                <div class="family-member-relation" data-i18n="famGM">Grandmother (दादीजी)</div>
+                <div class="family-member-details" data-i18n="famMDesc">Guiding pillar of cultural traditions and family warmth.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Parents Card -->
+          <div class="glass-card family-card fade-up-init">
+            <span class="family-generation-tag" data-i18n="famG2Tag">Parents (माता - पिता)</span>
+
+            <!-- Father -->
+            <div class="family-member-row">
+              <div class="family-member-avatar">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div>
+                <div class="family-member-name">Badri Prasad</div>
+                <div class="family-member-relation" data-i18n="famFather">Father (पिताजी)</div>
+                <div class="family-member-details" data-i18n="famFatherDesc">Head of the family, guardian, and mentor.</div>
+              </div>
+            </div>
+
+            <!-- Mother -->
+            <div class="family-member-row">
+              <div class="family-member-avatar">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+              </div>
+              <div>
+                <div class="family-member-name">Gita Devi</div>
+                <div class="family-member-relation" data-i18n="famMother">Mother (माताजी)</div>
+                <div class="family-member-details" data-i18n="famMotherDesc">Home Maker with loving care and traditional values.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Self & Siblings Card -->
+          <div class="glass-card family-card fade-up-init" style="grid-column: 1 / -1;">
+            <span class="family-generation-tag" data-i18n="famG3Tag">Self & Siblings (भाई - बहन)</span>
+
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:1.25rem;">
+              <!-- Self -->
+              <div class="family-member-row" style="background:rgba(56, 189, 248, 0.04); padding:0.8rem; border-radius:var(--radius-sm); border:1px solid rgba(56, 189, 248, 0.15);">
+                <div class="family-member-avatar" style="border-color:var(--accent-cyan); color:var(--accent-cyan);">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </div>
+                <div>
+                  <div class="family-member-name">Abhishek Kumar</div>
+                  <div class="family-member-relation" style="color:var(--accent-cyan);" data-i18n="famSelf">Self (स्वयं) - Eldest</div>
+                  <div class="family-member-details" data-i18n="famSelfDesc">ICT Instructor (Govt School), Web Developer, BBA, CS Diploma, M.Com (Pursuing).</div>
+                </div>
+              </div>
+
+              <!-- Younger Brother 1 (Indian Navy) -->
+              <div class="family-member-row" style="background:rgba(245, 158, 11, 0.05); padding:0.8rem; border-radius:var(--radius-sm); border:1px solid rgba(245, 158, 11, 0.2);">
+                <div class="family-member-avatar" style="border-color:var(--accent-gold); color:var(--accent-gold);">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <div>
+                  <div class="family-member-name">Amitesh Kumar</div>
+                  <div class="family-member-relation" style="color:var(--accent-gold);" data-i18n="famB1">Younger Brother (छोटा भाई)</div>
+                  <div class="family-member-details" data-i18n="famB1Desc"><strong>SSR Medical Assistant — Indian Navy (भारतीय नौसेना)</strong>. Serving the nation with honor.</div>
+                </div>
+              </div>
+
+              <!-- Younger Brother 2 -->
+              <div class="family-member-row" style="background:rgba(129, 140, 248, 0.04); padding:0.8rem; border-radius:var(--radius-sm); border:1px solid var(--border-subtle);">
+                <div class="family-member-avatar">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </div>
+                <div>
+                  <div class="family-member-name">Abhinash Kumar</div>
+                  <div class="family-member-relation" data-i18n="famB2">Younger Brother (छोटा भाई)</div>
+                  <div class="family-member-details" data-i18n="famB2Desc">Pursuing Bachelor of Arts (B.A.). Focusing on higher academic graduation.</div>
+                </div>
+              </div>
+
+              <!-- Younger Sister -->
+              <div class="family-member-row" style="background:rgba(236, 72, 153, 0.04); padding:0.8rem; border-radius:var(--radius-sm); border:1px solid rgba(236, 72, 153, 0.2);">
+                <div class="family-member-avatar" style="border-color:var(--accent-magenta); color:var(--accent-magenta);">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                </div>
+                <div>
+                  <div class="family-member-name">Archana Kumari</div>
+                  <div class="family-member-relation" style="color:var(--accent-magenta);" data-i18n="famSis">Younger Sister (छोटी बहन)</div>
+                  <div class="family-member-details" data-i18n="famSisDesc">Pursuing Bachelor of Arts (B.A.). Dedicated to academic excellence.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------- 7. PROJECTS SECTION ---------------- -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header fade-up-init">
+          <span class="section-badge" data-i18n="projBadge">Portfolio Work</span>
+          <h2 class="section-title" data-i18n="projTitle">Featured Projects & Concepts</h2>
+          <p class="section-desc" data-i18n="projSubtitle">Web platforms, informational portals, and educational utilities built with modern standards.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- ABHIHUB -->
+          <div class="glass-card project-card fade-up-init">
+            <div class="project-top">
+              <span class="project-type-tag" data-i18n="p1Tag">Digital Portal Concept</span>
+              <h3 class="project-title">ABHIHUB</h3>
+              <p class="project-desc" data-i18n="p1Desc">
+                A hybrid web platform concept integrating regional news, essential citizen services, educational updates, and digital utility tools into a unified user-friendly portal.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <div class="project-tags-mini">
+                <span class="project-tag-pill">Web Tech</span>
+                <span class="project-tag-pill">Portal</span>
+                <span class="project-tag-pill">Information</span>
+              </div>
+              <a href="#" class="project-link-btn" aria-label="Learn more about ABHIHUB">
+                <span data-i18n="btnViewDetails">Details</span> &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Personal Portfolio -->
+          <div class="glass-card project-card fade-up-init">
+            <div class="project-top">
+              <span class="project-type-tag" data-i18n="p2Tag">Personal Branding</span>
+              <h3 class="project-title" data-i18n="p2Title">Personal Portfolio & Bio-Data</h3>
+              <p class="project-desc" data-i18n="p2Desc">
+                A lightweight, accessible, and high-performance single-page portfolio crafted in pure HTML5, CSS3, and Vanilla JavaScript with a multi-language switcher and responsive UI.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <div class="project-tags-mini">
+                <span class="project-tag-pill">HTML5</span>
+                <span class="project-tag-pill">CSS3</span>
+                <span class="project-tag-pill">JavaScript</span>
+              </div>
+              <a href="#home" class="project-link-btn">
+                <span data-i18n="btnCurrentPage">Active View</span> &uarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Digital Service Center -->
+          <div class="glass-card project-card fade-up-init">
+            <div class="project-top">
+              <span class="project-type-tag" data-i18n="p3Tag">Service Interface</span>
+              <h3 class="project-title" data-i18n="p3Title">Digital Service Center Portal</h3>
+              <p class="project-desc" data-i18n="p3Desc">
+                A conceptual web dashboard designed for rural service kiosks (CSP / Pragya Kendra) to showcase available government applications, forms, and service guidelines.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <div class="project-tags-mini">
+                <span class="project-tag-pill">UI/UX</span>
+                <span class="project-tag-pill">Public Service</span>
+              </div>
+              <a href="#" class="project-link-btn">
+                <span data-i18n="btnConcept">Concept</span> &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- News & Content -->
+          <div class="glass-card project-card fade-up-init">
+            <div class="project-top">
+              <span class="project-type-tag" data-i18n="p4Tag">Publishing & Media</span>
+              <h3 class="project-title" data-i18n="p4Title">Regional News & Content Hub</h3>
+              <p class="project-desc" data-i18n="p4Desc">
+                A responsive content layout optimized for rapid article reading, clean typography, category filtering, and lightweight mobile access on rural cellular networks.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <div class="project-tags-mini">
+                <span class="project-tag-pill">CMS</span>
+                <span class="project-tag-pill">Responsive</span>
+              </div>
+              <a href="#" class="project-link-btn">
+                <span data-i18n="btnConcept">Concept</span> &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Educational ICT Projects -->
+          <div class="glass-card project-card fade-up-init">
+            <div class="project-top">
+              <span class="project-type-tag" data-i18n="p5Tag">E-Learning & Pedagogy</span>
+              <h3 class="project-title" data-i18n="p5Title">School ICT Learning Resources</h3>
+              <p class="project-desc" data-i18n="p5Desc">
+                Curated repository of computer quiz sheets, interactive shortcut guides, lab assignment worksheets, and computer hardware diagrams used in high school instruction.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <div class="project-tags-mini">
+                <span class="project-tag-pill">Education</span>
+                <span class="project-tag-pill">Quizzes</span>
+              </div>
+              <a href="#" class="project-link-btn">
+                <span data-i18n="btnInUse">Classroom In-Use</span> &bull;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------- 8. SERVICES SECTION ---------------- -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header fade-up-init">
+          <span class="section-badge" data-i18n="servBadge">Offerings</span>
+          <h2 class="section-title" data-i18n="servTitle">What I Can Help With</h2>
+          <p class="section-desc" data-i18n="servSubtitle">Professional assistance across web solutions, computer training, and digital documentation.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="glass-card service-card fade-up-init">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="s1Title">Website Development</h3>
+            <p class="service-desc" data-i18n="s1Desc">Developing clean, responsive, fast-loading personal portfolios, business pages, and landing sites.</p>
+          </div>
+
+          <div class="glass-card service-card fade-up-init">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M20.4 14.5L16 10 4 20"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="s2Title">Website Design</h3>
+            <p class="service-desc" data-i18n="s2Desc">Crafting intuitive, accessible mobile-friendly layouts with modern CSS and subtle aesthetic styling.</p>
+          </div>
+
+          <div class="glass-card service-card fade-up-init">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="s3Title">ICT & Digital Training</h3>
+            <p class="service-desc" data-i18n="s3Desc">Hands-on computer training, office automation tools, typing basics, and general digital literacy.</p>
+          </div>
+
+          <div class="glass-card service-card fade-up-init">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="s4Title">Digital Documentation</h3>
+            <p class="service-desc" data-i18n="s4Desc">Preparing professional resumes, data entry sheets, PDF forms, official letters, and presentations.</p>
+          </div>
+
+          <div class="glass-card service-card fade-up-init">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="s5Title">WordPress Setup</h3>
+            <p class="service-desc" data-i18n="s5Desc">Installing, configuring, and maintaining CMS platforms, theme tailoring, and plugin integrations.</p>
+          </div>
+
+          <div class="glass-card service-card fade-up-init">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="s6Title">Basic SEO & Optimization</h3>
+            <p class="service-desc" data-i18n="s6Desc">Setting up metadata, semantic markup, and mobile speed optimizations to boost search visibility.</p>
+          </div>
+
+          <div class="glass-card service-card fade-up-init">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="s7Title">Digital Citizen Services</h3>
+            <p class="service-desc" data-i18n="s7Desc">Guidance and assistance with online citizen forms, educational registrations, and government portals.</p>
+          </div>
+
+          <div class="glass-card service-card fade-up-init">
+            <div class="service-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7z"/><line x1="9" y1="21" x2="15" y2="21"/></svg>
+            </div>
+            <h3 class="service-title" data-i18n="s8Title">AI & Productivity Tools</h3>
+            <p class="service-desc" data-i18n="s8Desc">Assisting teachers, students, and professionals in leveraging modern AI assistants for study and work.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------- 9. CONTACT SECTION ---------------- -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header fade-up-init">
+          <span class="section-badge" data-i18n="contactBadge">Get In Touch</span>
+          <h2 class="section-title" data-i18n="contactTitle">Let's Connect</h2>
+          <p class="section-desc" data-i18n="contactSubtitle">Have an inquiry regarding ICT instruction, web design, or digital collaboration? Reach out anytime.</p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Direct Details -->
+          <div class="contact-info-list">
+            <!-- Location -->
+            <div class="glass-card contact-item fade-up-init">
+              <div class="contact-item-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label" data-i18n="cLocLabel">Location</div>
+                <div class="contact-item-val" data-i18n="cLocVal">Palamu, Jharkhand, India</div>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="glass-card contact-item fade-up-init">
+              <div class="contact-item-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div style="flex:1;">
+                <div class="contact-item-label" data-i18n="cEmailLabel">Email Address</div>
+                <div class="contact-val-row">
+                  <a id="contact-email-link" href="#" class="contact-item-val"></a>
+                  <button id="copy-email-btn" class="copy-btn" data-i18n="btnCopy">Copy</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phone / WhatsApp -->
+            <div class="glass-card contact-item fade-up-init">
+              <div class="contact-item-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="contact-item-label" data-i18n="cPhoneLabel">Direct Phone & WhatsApp</div>
+                <div class="contact-item-val">
+                  <a id="contact-phone-link" href="#"></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Communication Action Box -->
+          <div class="glass-card contact-action-card fade-up-init">
+            <h3 class="action-card-title" data-i18n="cActionTitle">Direct Communication</h3>
+            <p class="action-card-desc" data-i18n="cActionDesc">
+              Click below to initiate an instant WhatsApp chat, place a direct voice call, or draft an email.
+            </p>
+            <div class="action-buttons-group">
+              <a id="contact-wa-action-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2C6.516 2 2.031 6.484 2.031 12c0 2.219.727 4.273 1.961 5.945L2 22l4.203-1.938A9.972 9.972 0 0 0 12.031 22c5.516 0 10-4.484 10-10s-4.484-10-10-10zm0 18.281c-1.859 0-3.578-.609-4.992-1.641l-.359-.266-2.602 1.203 1.227-2.508-.289-.383A8.257 8.257 0 0 1 3.75 12c0-4.562 3.719-8.281 8.281-8.281 4.562 0 8.281 3.719 8.281 8.281 0 4.562-3.719 8.281-8.281 8.281z"/></svg>
+                <span data-i18n="btnWhatsAppMe">WhatsApp Me</span>
+              </a>
+
+              <a id="contact-call-action-btn" href="#" class="btn btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span data-i18n="btnCallMe">Call Me</span>
+              </a>
+
+              <a id="contact-email-action-btn" href="#" class="btn btn-secondary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span data-i18n="btnEmailMe">Email Me</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ---------------- FLOATING ACTION BUTTONS ---------------- -->
+  <div class="floating-stack" aria-label="Quick Communication Options">
+    <!-- WhatsApp -->
+    <a id="float-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="float-btn float-btn-wa" aria-label="Chat on WhatsApp" data-tooltip="WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12.031 2C6.516 2 2.031 6.484 2.031 12c0 2.219.727 4.273 1.961 5.945L2 22l4.203-1.938A9.972 9.972 0 0 0 12.031 22c5.516 0 10-4.484 10-10s-4.484-10-10-10zm0 18.281c-1.859 0-3.578-.609-4.992-1.641l-.359-.266-2.602 1.203 1.227-2.508-.289-.383A8.257 8.257 0 0 1 3.75 12c0-4.562 3.719-8.281 8.281-8.281 4.562 0 8.281 3.719 8.281 8.281 0 4.562-3.719 8.281-8.281 8.281z"/>
+      </svg>
+    </a>
+
+    <!-- Phone Call -->
+    <a id="float-call-btn" href="#" class="float-btn float-btn-call" aria-label="Direct Phone Call" data-tooltip="Call">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+    </a>
+
+    <!-- Email -->
+    <a id="float-email-btn" href="#" class="float-btn float-btn-email" aria-label="Send an Email" data-tooltip="Email">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+        <polyline points="22,6 12,13 2,6"/>
+      </svg>
+    </a>
+
+    <!-- Go To Top Button -->
+    <button id="back-to-top" class="float-btn" aria-label="Back to Top" data-tooltip="Top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <polyline points="18 15 12 9 6 15"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- ---------------- FOOTER ---------------- -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-full-name" style="font-size:1.35rem;">ABHISHEK KUMAR</div>
+          <p class="footer-brand-desc" data-i18n="footerTagline">
+            ICT Instructor • Web Developer • Digital Professional. Fostering educational empowerment, providing practical web solutions, and carrying respectable family values in Palamu, Jharkhand.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title" data-i18n="fQuickLinks">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home" data-i18n="navHome">Home</a></li>
+            <li><a href="#about" data-i18n="navAbout">About</a></li>
+            <li><a href="#education" data-i18n="navEdu">Education</a></li>
+            <li><a href="#family" data-i18n="navFamily">Family & Bio-Data</a></li>
+            <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+            <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title" data-i18n="fContactInfo">Contact</h4>
+          <ul class="footer-links">
+            <li><span data-i18n="cLocVal">Palamu, Jharkhand, India</span></li>
+            <li><a id="footer-wa-link" href="#" target="_blank" rel="noopener noreferrer">WhatsApp (+91 6202299293)</a></li>
+            <li><a id="footer-phone-link" href="#">Call (+91 6202299293)</a></li>
+            <li><a id="footer-email-link" href="#">abhishekkumar016cs02@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; <span id="current-year">2026</span> Abhishek Kumar. <span data-i18n="fRights">All rights reserved.</span>
+        </div>
+        <div data-i18n="fBuiltWith">
+          Handcrafted with Pure HTML, CSS & Vanilla JavaScript
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ---------------- JAVASCRIPT APPLICATION LOGIC ---------------- -->
+  <script>
+    /*
+     * 1. PERSONAL DETAILS & CONFIGURATION
+     * Updated with real details provided:
+     * Phone & WhatsApp: 6202299293
+     * Email: abhishekkumar016cs02@gmail.com
+     */
+    const CONTACT = {
+      phone: "+916202299293",
+      whatsapp: "916202299293",
+      email: "abhishekkumar016cs02@gmail.com"
+    };
+
+    /*
+     * Google Drive Image Direct Link
+     * ID: 1XSPKDPJZ2ZooJrHEOzrpg1iCdFsvzqp-
+     */
+    const PROFILE_IMAGE_URL = "https://lh3.googleusercontent.com/d/1XSPKDPJZ2ZooJrHEOzrpg1iCdFsvzqp-";
+
+    /*
+     * 2. TRANSLATION DICTIONARY (EN & HI)
+     */
+    const translations = {
+      en: {
+        navHome: "Home",
+        navAbout: "About",
+        navSkills: "Skills",
+        navExp: "Experience",
+        navEdu: "Education",
+        navFamily: "Family & Bio-Data",
+        navProjects: "Projects",
+        navServices: "Services",
+        navContact: "Contact",
+
+        heroBadge: "ICT Instructor • Web Developer • Digital Professional",
+        heroGreeting: "Hi, I'm",
+        heroTagline: "Building Digital Skills. Creating Practical Solutions.",
+        heroIntro: "Empowering students and communities through ICT education, modern web technologies, and reliable digital services across Jharkhand, India.",
+        btnExplore: "Explore My Work",
+        btnBioData: "Family Bio-Data",
+        btnContact: "Contact Me",
+        scrollText: "Scroll to explore ↓",
+        chip1Title: "ICT Educator",
+        chip1Sub: "PM SHRI High School",
+        chip2Title: "Web & Tech",
+        chip2Sub: "Solutions & Content",
+
+        aboutBadge: "Professional Profile",
+        aboutTitle: "Dedicated to Digital Literacy & Practical Technology",
+        aboutSubtitle: "Bridging the gap between computer science theory and real-world execution.",
+        aboutP1: "I am an <strong>ICT Instructor, Web Developer, and Digital Professional</strong> based in Palamu, Jharkhand. My passion lies at the intersection of technology education and web engineering—empowering learners with foundational digital skills while crafting efficient, accessible web solutions.",
+        aboutP2: "Currently serving as an ICT Instructor at <strong>PM SHRI Upgraded High School Karkatta</strong> through EDIQUE SOLUTION PVT LTD, I lead computer lab sessions, train students in digital tools, and promote technology-enabled learning environments.",
+        aboutP3: "With a solid educational foundation comprising a <strong>Polytechnic in Computer Science Engineering (75.94%)</strong> and a <strong>BBA (66.58%)</strong>, I combine technical precision with structured management perspective. I am continually advancing my academic horizon through my ongoing <strong>M.Com</strong> degree.",
+        hl1Title: "ICT & Digital Education",
+        hl1Desc: "Delivering structured digital literacy curricula and hands-on laboratory experiences to school students.",
+        hl2Title: "Web Development",
+        hl2Desc: "Building clean, standards-compliant websites with HTML, CSS, JavaScript, PHP, and modern tools.",
+        hl3Title: "Digital Services",
+        hl3Desc: "Assisting citizens, students, and businesses with digital paperwork, portals, and online services.",
+        hl4Title: "Technology & AI",
+        hl4Desc: "Leveraging AI productivity tools, prompt techniques, and automation to streamline workflows.",
+
+        skillsBadge: "Capabilities",
+        skillsTitle: "Skills & Technical Competencies",
+        skillsSubtitle: "Practical competencies honed across computer science labs, web projects, and classroom training.",
+        catTech: "Technical Skills",
+        catOffice: "Office & Productivity",
+        catAI: "Digital & AI Tools",
+        catProf: "Professional Skills",
+
+        expBadge: "Career Track",
+        expTitle: "Professional Experience",
+        expSubtitle: "Fostering digital empowerment and technology learning in government high school laboratories.",
+        expRole: "ICT Instructor",
+        expDates: "Nov 2022 — Present",
+        expCompany: "EDIQUE SOLUTION PVT LTD",
+        expLocation: "PM SHRI Upgraded High School Karkatta, Palamu, Jharkhand",
+        expDuty1: "Delivering structured ICT curriculum, computer education, and practical sessions for secondary students.",
+        expDuty2: "Maintaining computer laboratory systems, ensuring software readiness, and troubleshooting hardware/OS issues.",
+        expDuty3: "Guiding students in keyboard skills, office automation software, internet safety, and digital literacy basics.",
+        expDuty4: "Coordinating technology-assisted classroom activities and digital assessments for school evaluations.",
+        expDuty5: "Supporting school administrative staff with educational portal submissions and digital documentation.",
+
+        eduBadge: "Academics",
+        eduTitle: "Education & Qualifications",
+        eduSubtitle: "A blend of computer engineering foundation, management concepts, and strong scholastic excellence.",
+        edu1Degree: "Master of Commerce (M.Com)",
+        edu1Status: "Pursuing",
+        edu1Inst: "Higher Postgraduate Studies",
+        edu1Desc: "Advancing analytical, financial, and organizational management expertise.",
+        edu2Degree: "Bachelor of Business Administration (BBA)",
+        edu2Inst: "SSJSN College Garhwa • Nilamber Pitamber University",
+        edu2Desc: "Covered business management, communications, data analysis, and professional organizational skills.",
+        edu2Score: "Score: 66.58%",
+        edu3Degree: "Polytechnic in Computer Science & Engineering",
+        edu3Inst: "Diploma Engineering Institute",
+        edu3Desc: "Comprehensive training in computer fundamentals, programming languages, DBMS, OS, and networking.",
+        edu3Score: "Score: 75.94% (First Division)",
+        edu4Degree: "ADCA (Advance Diploma in Computer Applications)",
+        edu4Inst: "Computer Applications Training",
+        edu4Desc: "Extensive practical coursework in office suites, internet tools, accounting basics, and digital workflow systems.",
+        edu5Degree: "Matriculation (10th Standard)",
+        edu5Inst: "Kisan High School Oria • JAC Board",
+        edu5Desc: "Foundational high school education completed under Jharkhand Academic Council (JAC Board) with outstanding academic performance.",
+        edu5Score: "Score: 83.00% (Distinction)",
+
+        famBadge: "Personal & Family Bio-Data",
+        famTitle: "Family Background & Profile",
+        famSubtitle: "A respectful, close-knit family of 8 members with strong cultural roots, educational standing, and patriotic service values.",
+        famTotal: "Total Family Members",
+        famNative: "Native Region (Jharkhand)",
+        famPride: "Family Pride & Service",
+        famCulture: "Culture & Integrity",
+        famG1Tag: "Grandparents (बुजुर्ग / अभिभावक)",
+        famGF: "Grandfather (दादाजी)",
+        famGDesc: "Respected family elder and patriarch.",
+        famGM: "Grandmother (दादीजी)",
+        famMDesc: "Guiding pillar of cultural traditions and family warmth.",
+        famG2Tag: "Parents (माता - पिता)",
+        famFather: "Father (पिताजी)",
+        famFatherDesc: "Head of the family, guardian, and mentor.",
+        famMother: "Mother (माताजी)",
+        famMotherDesc: "Home Maker with loving care and traditional values.",
+        famG3Tag: "Self & Siblings (भाई - बहन)",
+        famSelf: "Self (स्वयं) - Eldest",
+        famSelfDesc: "ICT Instructor (Govt School), Web Developer, BBA, CS Diploma, M.Com (Pursuing).",
+        famB1: "Younger Brother (छोटा भाई)",
+        famB1Desc: "SSR Medical Assistant — Indian Navy (भारतीय नौसेना). Serving the nation with honor.",
+        famB2: "Younger Brother (छोटा भाई)",
+        famB2Desc: "Pursuing Bachelor of Arts (B.A.). Focusing on higher academic graduation.",
+        famSis: "Younger Sister (छोटी बहन)",
+        famSisDesc: "Pursuing Bachelor of Arts (B.A.). Dedicated to academic excellence.",
+
+        projBadge: "Portfolio Work",
+        projTitle: "Featured Projects & Concepts",
+        projSubtitle: "Web platforms, informational portals, and educational utilities built with modern standards.",
+        p1Tag: "Digital Portal Concept",
+        p1Desc: "A hybrid web platform concept integrating regional news, essential citizen services, educational updates, and digital utility tools into a unified user-friendly portal.",
+        p2Tag: "Personal Branding",
+        p2Title: "Personal Portfolio & Bio-Data",
+        p2Desc: "A lightweight, accessible, and high-performance single-page portfolio crafted in pure HTML5, CSS3, and Vanilla JavaScript with a multi-language switcher and responsive UI.",
+        p3Tag: "Service Interface",
+        p3Title: "Digital Service Center Portal",
+        p3Desc: "A conceptual web dashboard designed for rural service kiosks (CSP / Pragya Kendra) to showcase available government applications, forms, and service guidelines.",
+        p4Tag: "Publishing & Media",
+        p4Title: "Regional News & Content Hub",
+        p4Desc: "A responsive content layout optimized for rapid article reading, clean typography, category filtering, and lightweight mobile access on rural cellular networks.",
+        p5Tag: "E-Learning & Pedagogy",
+        p5Title: "School ICT Learning Resources",
+        p5Desc: "Curated repository of computer quiz sheets, interactive shortcut guides, lab assignment worksheets, and computer hardware diagrams used in high school instruction.",
+        btnViewDetails: "Details",
+        btnCurrentPage: "Active View",
+        btnConcept: "Concept",
+        btnInUse: "Classroom In-Use",
+
+        servBadge: "Offerings",
+        servTitle: "What I Can Help With",
+        servSubtitle: "Professional assistance across web solutions, computer training, and digital documentation.",
+        s1Title: "Website Development",
+        s1Desc: "Developing clean, responsive, fast-loading personal portfolios, business pages, and landing sites.",
+        s2Title: "Website Design",
+        s2Desc: "Crafting intuitive, accessible mobile-friendly layouts with modern CSS and subtle aesthetic styling.",
+        s3Title: "ICT & Digital Training",
+        s3Desc: "Hands-on computer training, office automation tools, typing basics, and general digital literacy.",
+        s4Title: "Digital Documentation",
+        s4Desc: "Preparing professional resumes, data entry sheets, PDF forms, official letters, and presentations.",
+        s5Title: "WordPress Setup",
+        s5Desc: "Installing, configuring, and maintaining CMS platforms, theme tailoring, and plugin integrations.",
+        s6Title: "Basic SEO & Optimization",
+        s6Desc: "Setting up metadata, semantic markup, and mobile speed optimizations to boost search visibility.",
+        s7Title: "Digital Citizen Services",
+        s7Desc: "Guidance and assistance with online citizen forms, educational registrations, and government portals.",
+        s8Title: "AI & Productivity Tools",
+        s8Desc: "Assisting teachers, students, and professionals in leveraging modern AI assistants for study and work.",
+
+        contactBadge: "Get In Touch",
+        contactTitle: "Let's Connect",
+        contactSubtitle: "Have an inquiry regarding ICT instruction, web design, or digital collaboration? Reach out anytime.",
+        cLocLabel: "Location",
+        cLocVal: "Palamu, Jharkhand, India",
+        cEmailLabel: "Email Address",
+        btnCopy: "Copy",
+        copiedText: "Copied!",
+        cPhoneLabel: "Direct Phone & WhatsApp",
+        cActionTitle: "Direct Communication",
+        cActionDesc: "Click below to initiate an instant WhatsApp chat, place a direct voice call, or draft an email.",
+        btnWhatsAppMe: "WhatsApp Me",
+        btnCallMe: "Call Me",
+        btnEmailMe: "Email Me",
+
+        footerTagline: "ICT Instructor • Web Developer • Digital Professional. Fostering educational empowerment, providing practical web solutions, and carrying respectable family values in Palamu, Jharkhand.",
+        fQuickLinks: "Quick Links",
+        fContactInfo: "Contact",
+        fRights: "All rights reserved.",
+        fBuiltWith: "Handcrafted with Pure HTML, CSS & Vanilla JavaScript",
+
+        tipWA: "WhatsApp",
+        tipCall: "Call",
+        tipEmail: "Email",
+        tipTop: "Top"
+      },
+
+      hi: {
+        navHome: "होम",
+        navAbout: "परिचय",
+        navSkills: "कौशल",
+        navExp: "अनुभव",
+        navEdu: "शिक्षा",
+        navFamily: "पारिवारिक बायो-डाटा",
+        navProjects: "प्रोजेक्ट्स",
+        navServices: "सेवाएं",
+        navContact: "संपर्क",
+
+        heroBadge: "आईसीटी प्रशिक्षक • वेब डेवलपर • डिजिटल प्रोफेशनल",
+        heroGreeting: "नमस्ते, मैं हूँ",
+        heroTagline: "डिजिटल कौशल सिखाना और उपयोगी समाधान बनाना।",
+        heroIntro: "पलामू, झारखंड में आईसीटी शिक्षा, आधुनिक वेब तकनीकों और डिजिटल सेवाओं के माध्यम से विद्यार्थियों और समाज को तकनीकी रूप से सशक्त बनाना।",
+        btnExplore: "मेरा काम देखें",
+        btnBioData: "पारिवारिक विवरण",
+        btnContact: "संपर्क करें",
+        scrollText: "नीचे स्क्रॉल करें ↓",
+        chip1Title: "आईसीटी शिक्षक",
+        chip1Sub: "पीएम श्री हाई स्कूल",
+        chip2Title: "वेब व तकनीक",
+        chip2Sub: "समाधान एवं कंटेंट",
+
+        aboutBadge: "व्यावसायिक परिचय",
+        aboutTitle: "डिजिटल साक्षरता और व्यावहारिक तकनीक के प्रति समर्पित",
+        aboutSubtitle: "कंप्यूटर विज्ञान के सिद्धांतों और व्यावहारिक उपयोग के बीच सेतु निर्माण।",
+        aboutP1: "मैं पलामू, झारखंड से एक <strong>आईसीटी इंस्ट्रक्टर, वेब डेवलपर और डिजिटल प्रोफेशनल</strong> हूँ। मेरा मुख्य उद्देश्य विद्यार्थियों को कंप्यूटर और इंटरनेट के व्यावहारिक कौशल सिखाना तथा आधुनिक, सुलभ वेब समाधान विकसित करना है।",
+        aboutP2: "वर्तमान में मैं EDIQUE SOLUTION PVT LTD के माध्यम से <strong>पीएम श्री उत्क्रमित उच्च विद्यालय करकट्टा</strong> में आईसीटी प्रशिक्षक के रूप में कार्यरत हूँ, जहाँ मैं कंप्यूटर लैब प्रशिक्षण और डिजिटल शिक्षण का संचालन करता हूँ।",
+        aboutP3: "मेरी शैक्षणिक पृष्ठभूमि में <strong>कंप्यूटर साइंस इंजीनियरिंग में पॉलिटेक्निक (75.94%)</strong> और <strong>BBA (66.58%)</strong> शामिल हैं। तकनीकी ज्ञान के साथ-साथ प्रबंधन कौशल को मजबूत करने के लिए मैं वर्तमान में <strong>M.Com</strong> की पढ़ाई भी कर रहा हूँ।",
+        hl1Title: "आईसीटी व डिजिटल शिक्षा",
+        hl1Desc: "स्कूली विद्यार्थियों को व्यवस्थित कंप्यूटर साक्षरता और लैब में व्यावहारिक प्रशिक्षण प्रदान करना।",
+        hl2Title: "वेब डेवलपमेंट",
+        hl2Desc: "HTML, CSS, JavaScript और PHP के माध्यम से आधुनिक व मानक आधारित वेबसाइट तैयार करना।",
+        hl3Title: "डिजिटल सेवाएं",
+        hl3Desc: "नागरिकों, छात्रों और व्यवसायियों को ऑनलाइन फॉर्म, पोर्टल और डिजिटल प्रलेखन में सहायता करना।",
+        hl4Title: "तकनीक एवं एआई टूल्स",
+        hl4Desc: "दैनिक कार्यों और शिक्षण में आधुनिक आर्टिफिशियल इंटेलिजेंस टूल्स का कुशल उपयोग।",
+
+        skillsBadge: "कार्यक्षमता",
+        skillsTitle: "कौशल एवं तकनीकी दक्षता",
+        skillsSubtitle: "कंप्यूटर लैब, वेब प्रोजेक्ट्स और शिक्षण अनुभव के दौरान विकसित मुख्य कौशल।",
+        catTech: "तकनीकी कौशल",
+        catOffice: "ऑफिस एवं उत्पादकता",
+        catAI: "डिजिटल एवं एआई टूल्स",
+        catProf: "व्यावसायिक कौशल",
+
+        expBadge: "कार्य अनुभव",
+        expTitle: "व्यावसायिक अनुभव",
+        expSubtitle: "सरकारी उच्च विद्यालय की कंप्यूटर प्रयोगशाला में डिजिटल साक्षरता का प्रसार।",
+        expRole: "आईसीटी इंस्ट्रक्टर (ICT Instructor)",
+        expDates: "नवंबर 2022 — वर्तमान",
+        expCompany: "EDIQUE SOLUTION PVT LTD",
+        expLocation: "पीएम श्री उत्क्रमित उच्च विद्यालय करकट्टा, पलामू, झारखंड",
+        expDuty1: "माध्यमिक स्तर के विद्यार्थियों को कंप्यूटर पाठ्यक्रम और व्यावहारिक प्रशिक्षण देना।",
+        expDuty2: "कंप्यूटर लैब के सिस्टम, ऑपरेटिंग सिस्टम और सॉफ्टवेयर का सुचारू संचालन सुनिश्चित करना।",
+        expDuty3: "विद्यार्थियों को टाइपिंग, एमएस ऑफिस, इंटरनेट सुरक्षा और बुनियादी डिजिटल ज्ञान सिखाना।",
+        expDuty4: "विद्यालय स्तर पर तकनीक आधारित गतिविधियों और मूल्यांकन कार्यों का समन्वय करना।",
+        expDuty5: "विद्यालय के प्रशासनिक और ऑनलाइन पोर्टल संबंधी डिजिटल कार्यों में तकनीकी सहयोग प्रदान करना।",
+
+        eduBadge: "शैक्षणिक योग्यता",
+        eduTitle: "शिक्षा एवं प्रमाण पत्र",
+        eduSubtitle: "कंप्यूटर इंजीनियरिंग, व्यवसाय प्रबंधन और उच्च वाणिज्यिक अध्ययन का समन्वय।",
+        edu1Degree: "मास्टर ऑफ कॉमर्स (M.Com)",
+        edu1Status: "अध्ययनरत (Pursuing)",
+        edu1Inst: "उच्च स्नातकोत्तर अध्ययन",
+        edu1Desc: "वित्तीय, वाणिज्यिक और संगठनात्मक प्रबंधन का उन्नत अध्ययन।",
+        edu2Degree: "बैचलर ऑफ बिजनेस एडमिनिस्ट्रेशन (BBA)",
+        edu2Inst: "एस.एस.जे.एस.एन. कॉलेज गढ़वा • नीलांबर पीतांबर विश्वविद्यालय",
+        edu2Desc: "व्यावसायिक प्रबंधन, संचार कौशल, डाटा विश्लेषण और प्रबंधकीय रणनीतियों का अध्ययन।",
+        edu2Score: "प्राप्तांक: 66.58%",
+        edu3Degree: "पॉलिटेक्निक (कंप्यूटर साइंस इंजीनियरिंग)",
+        edu3Inst: "डिप्लोमा इंजीनियरिंग संस्थान",
+        edu3Desc: "प्रोग्रामिंग, डेटाबेस मैनेजमेंट (DBMS), नेटवर्किंग और कंप्यूटर आर्किटेक्चर का गहन अध्ययन।",
+        edu3Score: "प्राप्तांक: 75.94% (प्रथम श्रेणी)",
+        edu4Degree: "ADCA (एडवांस डिप्लोमा इन कंप्यूटर एप्लीकेशंस)",
+        edu4Inst: "कंप्यूटर एप्लीकेशन प्रशिक्षण संस्थान",
+        edu4Desc: "ऑफिस पैकेज, इंटरनेट टूल्स, अकाउंटिंग बेसिक्स और डिजिटल वर्कफ़्लो का व्यावहारिक प्रशिक्षण।",
+        edu5Degree: "मैट्रिकुलेशन (10वीं बोर्ड)",
+        edu5Inst: "किसान हाई स्कूल ओरिया • JAC बोर्ड",
+        edu5Desc: "झारखंड एकेडमिक काउंसिल (JAC बोर्ड) से उत्कृष्ट अंकों के साथ माध्यमिक शिक्षा उत्तीर्ण।",
+        edu5Score: "प्राप्तांक: 83.00% (विशिष्ट योग्यता)",
+
+        famBadge: "पारिवारिक विवरण (बायो-डाटा)",
+        famTitle: "पारिवारिक पृष्ठभूमि एवं परिचय",
+        famSubtitle: "8 सदस्यों का सुसंस्कृत, प्रतिष्ठित एवं संयुक्त परिवार — जहां शिक्षा, संस्कार और राष्ट्रसेवा का अद्वितीय समन्वय है।",
+        famTotal: "कुल परिवार सदस्य",
+        famNative: "मूल निवास (झारखंड)",
+        famPride: "राष्ट्रसेवा में योगदान",
+        famCulture: "संस्कार व प्रतिष्ठा",
+        famG1Tag: "बुजुर्ग / दादा-दादी",
+        famGF: "ठाकुर साव",
+        famGDesc: "परिवार के वरिष्ठ संरक्षक एवं मार्गदर्शक।",
+        famGM: "बचो देवी",
+        famMDesc: "पारिवारिक संस्कारों एवं स्नेह की आधारशिला।",
+        famG2Tag: "माता - पिता",
+        famFather: "बद्री प्रसाद",
+        famFatherDesc: "परिवार के मुखिया एवं अभिभावक।",
+        famMother: "गीता देवी",
+        famMotherDesc: "गृहणी, स्नेहशील एवं समर्पित माताजी।",
+        famG3Tag: "स्वयं एवं भाई - बहन",
+        famSelf: "अभिषेक कुमार (स्वयं - ज्येष्ठ)",
+        famSelfDesc: "आईसीटी इंस्ट्रक्टर (सरकारी विद्यालय), वेब डेवलपर, BBA, कंप्यूटर साइंस डिप्लोमा, M.Com (अध्ययनरत)।",
+        famB1: "अमितेश कुमार (छोटा भाई)",
+        famB1Desc: "SSR मेडिकल असिस्टेंट — भारतीय नौसेना (Indian Navy)। देश सेवा में समर्पित।",
+        famB2: "अविनाश कुमार (छोटा भाई)",
+        famB2Desc: "स्नातक कला (B.A.) अध्ययनरत। उच्च शिक्षा में संलग्न।",
+        famSis: "अर्चना कुमारी (छोटी बहन)",
+        famSisDesc: "स्नातक कला (B.A.) अध्ययनरत। अध्ययनशील एवं संस्कारी।",
+
+        projBadge: "प्रोजेक्ट्स",
+        projTitle: "प्रमुख प्रोजेक्ट्स एवं अवधारणाएं",
+        projSubtitle: "आधुनिक मानकों पर तैयार किए गए वेब प्लेटफॉर्म, सूचना पोर्टल और शैक्षणिक साधन।",
+        p1Tag: "डिजिटल पोर्टल अवधारणा",
+        p1Desc: "क्षेत्रीय समाचार, आवश्यक नागरिक सेवाओं, शैक्षणिक अपडेट्स और डिजिटल टूल्स को जोड़ने वाला एक एकीकृत वेब पोर्टल कॉन्सेप्ट।",
+        p2Tag: "पर्सनल ब्रांडिंग",
+        p2Title: "पर्सनल पोर्टफोलियो एवं बायो-डाटा",
+        p2Desc: "प्योर HTML5, CSS3 और वैनिला जावास्क्रिप्ट से निर्मित, द्विभाषी समर्थन और मोबाइल रिस्पॉन्सिव पोर्टफोलियो।",
+        p3Tag: "सर्विस इंटरफेस",
+        p3Title: "डिजिटल सेवा केंद्र पोर्टल",
+        p3Desc: "ग्रामीण सेवा केंद्रों (प्रज्ञा केंद्र/CSP) के लिए उपलब्ध ऑनलाइन सेवाओं, फॉर्म और दिशानिर्देशों का सुगम डैशबोर्ड।",
+        p4Tag: "प्रकाशन एवं मीडिया",
+        p4Title: "स्थानीय समाचार एवं कंटेंट हब",
+        p4Desc: "धीमी इंटरनेट स्पीड पर भी तेजी से लोड होने वाला और मोबाइल पर पढ़ने के लिए अनुकूलित समाचार लेआउट।",
+        p5Tag: "ई-लर्निंग सामग्री",
+        p5Title: "विद्यालय आईसीटी शिक्षण संसाधन",
+        p5Desc: "छात्रों के अभ्यास के लिए तैयार किए गए कंप्यूटर क्विज़, शॉर्टकट कीज़ चार्ट, लैब वर्कशीट और हार्डवेयर डायग्राम।",
+        btnViewDetails: "विवरण",
+        btnCurrentPage: "सक्रिय दृश्य",
+        btnConcept: "अवधारणा",
+        btnInUse: "कक्षा में प्रयुक्त",
+
+        servBadge: "सेवाएं",
+        servTitle: "मैं किन कामों में मदद कर सकता हूँ",
+        servSubtitle: "वेब विकास, कंप्यूटर प्रशिक्षण और डिजिटल प्रलेखन में पेशेवर सहायता।",
+        s1Title: "वेबसाइट डेवलपमेंट",
+        s1Desc: "व्यक्तिगत पोर्टफोलियो, व्यावसायिक पेज और संस्थागत वेबसाइट का सुचारू निर्माण।",
+        s2Title: "वेबसाइट डिजाइनिंग",
+        s2Desc: "आधुनिक, मोबाइल अनुकूल और उपयोगकर्ता के अनुकूल आकर्षक लेआउट डिजाइन करना।",
+        s3Title: "आईसीटी एवं कंप्यूटर प्रशिक्षण",
+        s3Desc: "शुरुआती और विद्यार्थियों के लिए बुनियादी कंप्यूटर, टाइपिंग और ऑफिस टूल्स का प्रशिक्षण।",
+        s4Title: "डिजिटल प्रलेखन (Documentation)",
+        s4Desc: "रिज्यूमे, डेटा एंट्री, पीडीएफ फॉर्म, आधिकारिक पत्र और पावरपॉइंट प्रेजेंटेशन तैयार करना।",
+        s5Title: "वर्डप्रेस (WordPress) सेटअप",
+        s5Desc: "वेबसाइट इंस्टालेशन, थीम कस्टमाइज़ेशन, आवश्यक प्लगइन्स और बुनियादी प्रबंधन।",
+        s6Title: "बेसिक एसईओ (SEO)",
+        s6Desc: "गूगल सर्च में दृश्यता सुधारने के लिए मेटा टैग्स, संरचित डेटा और स्पीड ऑप्टिमाइजेशन।",
+        s7Title: "ऑनलाइन नागरिक सेवाएं",
+        s7Desc: "सरकारी योजनाओं, छात्रवृत्ति और ऑनलाइन फॉर्म से संबंधित डिजिटल कार्यों में तकनीकी सहायता।",
+        s8Title: "एआई एवं प्रोडक्टिविटी टूल्स",
+        s8Desc: "शिक्षकों और छात्रों को पढ़ाई व कार्य में आधुनिक एआई टूल्स का उपयोग सिखाना।",
+
+        contactBadge: "संपर्क",
+        contactTitle: "आइए जुड़ते हैं",
+        contactSubtitle: "आईसीटी शिक्षा, वेब डेवलपमेंट या डिजिटल प्रोजेक्ट से संबंधित बातचीत के लिए कभी भी संपर्क करें।",
+        cLocLabel: "स्थान",
+        cLocVal: "पलामू, झारखंड, भारत",
+        cEmailLabel: "ईमेल पता",
+        btnCopy: "कॉपी करें",
+        copiedText: "कॉपी हो गया!",
+        cPhoneLabel: "फोन एवं व्हाट्सएप",
+        cActionTitle: "त्वरित संवाद",
+        cActionDesc: "सीधे व्हाट्सएप पर संदेश भेजें, कॉल करें या ईमेल लिखें:",
+        btnWhatsAppMe: "व्हाट्सएप करें",
+        btnCallMe: "कॉल करें",
+        btnEmailMe: "ईमेल भेजें",
+
+        footerTagline: "आईसीटी प्रशिक्षक • वेब डेवलपर • डिजिटल प्रोफेशनल। पलामू, झारखंड में डिजिटल शिक्षा, व्यावहारिक वेब समाधान एवं पारिवारिक संस्कार।",
+        fQuickLinks: "महत्वपूर्ण लिंक",
+        fContactInfo: "संपर्क जानकारी",
+        fRights: "सर्वाधिकार सुरक्षित।",
+        fBuiltWith: "HTML, CSS व JavaScript द्वारा निर्मित",
+
+        tipWA: "व्हाट्सएप",
+        tipCall: "कॉल करें",
+        tipEmail: "ईमेल",
+        tipTop: "ऊपर जाएं"
+      }
+    };
+
+    /*
+     * 3. APPLICATION LOGIC & EVENT LISTENERS
+     */
+    document.addEventListener("DOMContentLoaded", () => {
+      const langBtn = document.getElementById("lang-switch-btn");
+      const langDisplay = document.getElementById("lang-display");
+      const hamburgerBtn = document.getElementById("hamburger-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const mobileNavItems = document.querySelectorAll(".mobile-nav-item");
+      const navbar = document.getElementById("navbar");
+      const scrollProgress = document.getElementById("scroll-progress");
+      const backToTopBtn = document.getElementById("back-to-top");
+      const preloader = document.getElementById("preloader");
+      const currentYearSpan = document.getElementById("current-year");
+      const profileImg = document.getElementById("profile-img-element");
+      const profileFallback = document.getElementById("profile-fallback-element");
+
+      // Floating contact buttons
+      const floatWa = document.getElementById("float-wa-btn");
+      const floatCall = document.getElementById("float-call-btn");
+      const floatEmail = document.getElementById("float-email-btn");
+
+      // Contact section elements
+      const contactWaBtn = document.getElementById("contact-wa-action-btn");
+      const contactCallBtn = document.getElementById("contact-call-action-btn");
+      const contactEmailBtn = document.getElementById("contact-email-action-btn");
+      const contactEmailLink = document.getElementById("contact-email-link");
+      const contactPhoneLink = document.getElementById("contact-phone-link");
+      const copyEmailBtn = document.getElementById("copy-email-btn");
+
+      // Footer links
+      const footerWa = document.getElementById("footer-wa-link");
+      const footerPhone = document.getElementById("footer-phone-link");
+      const footerEmail = document.getElementById("footer-email-link");
+
+      // Year update
+      if (currentYearSpan) {
+        currentYearSpan.textContent = new Date().getFullYear();
+      }
+
+      // Configure direct links
+      const waLink = `https://wa.me/${CONTACT.whatsapp}`;
+      const callLink = `tel:${CONTACT.phone}`;
+      const mailLink = `mailto:${CONTACT.email}`;
+
+      if (floatWa) floatWa.href = waLink;
+      if (floatCall) floatCall.href = callLink;
+      if (floatEmail) floatEmail.href = mailLink;
+
+      if (contactWaBtn) contactWaBtn.href = waLink;
+      if (contactCallBtn) contactCallBtn.href = callLink;
+      if (contactEmailBtn) contactEmailBtn.href = mailLink;
+
+      if (contactEmailLink) {
+        contactEmailLink.href = mailLink;
+        contactEmailLink.textContent = CONTACT.email;
+      }
+      if (contactPhoneLink) {
+        contactPhoneLink.href = callLink;
+        contactPhoneLink.textContent = CONTACT.phone;
+      }
+
+      if (footerWa) footerWa.href = waLink;
+      if (footerPhone) footerPhone.href = callLink;
+      if (footerEmail) footerEmail.href = mailLink;
+
+      // Profile Image Loading & Graceful Fallback
+      if (profileImg) {
+        profileImg.src = PROFILE_IMAGE_URL;
+        profileImg.onerror = () => {
+          profileImg.style.display = "none";
+          if (profileFallback) {
+            profileFallback.style.display = "flex";
+          }
+        };
+      }
+
+      // Copy Email Feature
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener("click", () => {
+          navigator.clipboard.writeText(CONTACT.email).then(() => {
+            const currentLang = localStorage.getItem("ak_lang") || "en";
+            const originalText = translations[currentLang].btnCopy;
+            copyEmailBtn.textContent = translations[currentLang].copiedText;
+            setTimeout(() => {
+              copyEmailBtn.textContent = originalText;
+            }, 2000);
+          }).catch(() => {
+            prompt("Email Address:", CONTACT.email);
+          });
+        });
+      }
+
+      // Preloader Dismissal
+      window.addEventListener("load", () => {
+        if (preloader) {
+          preloader.style.opacity = "0";
+          setTimeout(() => {
+            preloader.style.display = "none";
+          }, 600);
+        }
+      });
+      setTimeout(() => {
+        if (preloader && preloader.style.display !== "none") {
+          preloader.style.opacity = "0";
+          setTimeout(() => {
+            preloader.style.display = "none";
+          }, 600);
+        }
+      }, 1500);
+
+      // Language Switcher Function
+      function applyLanguage(lang) {
+        const dict = translations[lang] || translations.en;
+
+        document.querySelectorAll("[data-i18n]").forEach(el => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) {
+            el.innerHTML = dict[key];
+          }
+        });
+
+        if (floatWa) floatWa.setAttribute("data-tooltip", dict.tipWA);
+        if (floatCall) floatCall.setAttribute("data-tooltip", dict.tipCall);
+        if (floatEmail) floatEmail.setAttribute("data-tooltip", dict.tipEmail);
+        if (backToTopBtn) backToTopBtn.setAttribute("data-tooltip", dict.tipTop);
+
+        if (lang === "hi") {
+          langDisplay.innerHTML = 'EN | <span class="active-lang">हिंदी</span>';
+          document.documentElement.lang = "hi";
+        } else {
+          langDisplay.innerHTML = '<span class="active-lang">EN</span> | HI';
+          document.documentElement.lang = "en";
+        }
+
+        localStorage.setItem("ak_lang", lang);
+      }
+
+      const savedLang = localStorage.getItem("ak_lang") || "en";
+      applyLanguage(savedLang);
+
+      langBtn.addEventListener("click", () => {
+        const active = localStorage.getItem("ak_lang") || "en";
+        const target = active === "en" ? "hi" : "en";
+        applyLanguage(target);
+      });
+
+      // Mobile Menu Toggle
+      function toggleMenu(isOpen) {
+        const open = isOpen !== undefined ? isOpen : !mobileMenu.classList.contains("open");
+        if (open) {
+          mobileMenu.classList.add("open");
+          hamburgerBtn.classList.add("open");
+          hamburgerBtn.setAttribute("aria-expanded", "true");
+          document.body.style.overflow = "hidden";
+        } else {
+          mobileMenu.classList.remove("open");
+          hamburgerBtn.classList.remove("open");
+          hamburgerBtn.setAttribute("aria-expanded", "false");
+          document.body.style.overflow = "";
+        }
+      }
+
+      hamburgerBtn.addEventListener("click", () => toggleMenu());
+      mobileNavItems.forEach(item => {
+        item.addEventListener("click", () => toggleMenu(false));
+      });
+
+      // Scroll Progress & Navbar Styles
+      window.addEventListener("scroll", () => {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+
+        if (scrollProgress) {
+          scrollProgress.style.width = scrolled + "%";
+        }
+
+        if (scrollTop > 50) {
+          navbar.classList.add("scrolled");
+        } else {
+          navbar.classList.remove("scrolled");
+        }
+
+        if (scrollTop > 450) {
+          backToTopBtn.classList.add("show");
+        } else {
+          backToTopBtn.classList.remove("show");
+        }
+      }, { passive: true });
+
+      backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // Scroll Spy Active Nav
+      const sections = document.querySelectorAll("section[id]");
+      const navLinks = document.querySelectorAll(".nav-link");
+
+      const spyObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute("id");
+            navLinks.forEach(link => {
+              if (link.getAttribute("href") === `#${id}`) {
+                link.classList.add("active");
+              } else {
+                link.classList.remove("active");
+              }
+            });
+          }
+        });
+      }, {
+        rootMargin: "-25% 0px -65% 0px",
+        threshold: 0
+      });
+
+      sections.forEach(sec => spyObserver.observe(sec));
+
+      // Scroll Reveal Animations
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in-view");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: "0px 0px -30px 0px"
+      });
+
+      document.querySelectorAll(".fade-up-init").forEach(el => {
+        revealObserver.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>
